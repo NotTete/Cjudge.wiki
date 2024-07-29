@@ -42,6 +42,8 @@ or
 cjudge-info problem-folder
 ```
 ### Example
+![cjudge-info-example.png](https://github.com/NotTete/Cjudge/blob/main/docs/cjudge-info-example.png)
 
+__Note__: In the case of problems without a judge little to no information will be displayed.
 # cjudge-submit
 # cjudge-test
