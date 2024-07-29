@@ -38,8 +38,6 @@ problem
 
 `--nosample`: By the default the a problem samples are downloaded. If '--nosample' empty sample test will be created.
 
-___
-
 # cjudge-info
 
 Its displays online information of a problem.
