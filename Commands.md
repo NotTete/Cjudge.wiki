@@ -10,10 +10,14 @@ cjudge-create judge problem
 - `uva`: [Uva Online Judge](https://onlinejudge.org/)
 - `aer`: [¡Acepta el Reto!](https://aceptaelreto.com/)
 
-__Note__: It is possible to provide no judge. In this case the problem created will have empty test samples, no statement and you won't be able to submit to any judge.
-```
-cjudge-create problem
-```
+> [!WARNING]
+> If you want to download Kattis problem statement you might find some problem if you don't have installed `latexmk` installed. Because kattis problem statements aren't directly downloaded, instead they are created using LaTeX with my package [kattispdf](https://github.com/NotTete/kattispdf).
+
+> [!NOTE]
+> It is possible to provide no judge. In this case the problem created will have empty test samples, no statement and you won't be able to submit to any judge.
+> ```
+> cjudge-create problem
+> ```
 
 ### Extra parameters
 `-p PATH`, `--path PATH`: By default the problem will be created as a folder in the current directory. If a `PATH` is provided it will be created inside the given path.
@@ -23,10 +27,6 @@ cjudge-create problem
 `--nostatement`: By the default the a problem statement is created. If '--nostatement' this behaviour is overriden.
 
 `--nosample`: By the default the a problem samples are downloaded. If '--nosample' empty sample test will be created.
-
-### Using Kattis
-
-If you want to download Kattis problem statement you might find some problem if you don't have installed `latexmk` installed. Because kattis problem statements aren't directly downloaded, instead they are created using LaTeX with my package [kattispdf](https://github.com/NotTete/kattispdf).
 
 ___
 
@@ -43,7 +43,7 @@ cjudge-info problem-folder
 ```
 ### Example
 ![cjudge-info-example.png](https://github.com/NotTete/Cjudge/blob/main/docs/cjudge-info-example.png)
-
-__Note__: In the case of problems without a judge little to no information will be displayed.
+> [!NOTE]
+> In the case of problems without a judge little to no information will be displayed.
 # cjudge-submit
 # cjudge-test
