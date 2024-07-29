@@ -70,6 +70,15 @@ cjudge-submit problem-folder
 ### Extra parameters
 `-n`, `--notest`: By default the problem is tested before being submitted. If `--notest` this behaviour is overriden.
 
-
-
 # cjudge-test
+Test a problem
+```
+cjudge-test problem-folder
+```
+
+### Extra parameters
+`-i`, `--interactive`: Test your problem with an interactive sample
+
+`-nf`, `--nofile`: By default `cjudge-test` create files ending at `.res` with the output of your program in the samples folder. `--nofile` overrides this behaviour
+
+`-o`, `--output`: It changes the displayed information when running test. Avilable options: `quiet`, `error` and `full`. The default mode can be changed on config file
