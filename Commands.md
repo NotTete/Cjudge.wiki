@@ -31,5 +31,17 @@ If you want to download Kattis problem statement you might find some problem if 
 ___
 
 # cjudge-info
+
+Its displays online information of a problem
+### Basic usage
+```
+cjudge-info judge problem
+```
+or
+```
+cjudge-info problem-folder
+```
+### Example
+
 # cjudge-submit
 # cjudge-test
