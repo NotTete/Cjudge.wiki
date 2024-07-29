@@ -12,6 +12,6 @@ Default test output mode. Default `full`. Available options:
 - `error`
 - `minimal`
 ### `kattis-username`
-Kattis username
+Kattis username. Must be set before submitting to Kattis
 ### `kattis-token`
-Kattis acess token
+Kattis acess token. Must be set before submitting to Kattis
