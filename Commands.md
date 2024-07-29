@@ -42,7 +42,7 @@ ___
 
 # cjudge-info
 
-Its displays online information of a problem
+Its displays online information of a problem.
 ### Basic usage
 ```
 cjudge-info judge problem
@@ -57,4 +57,21 @@ cjudge-info problem-folder
 > [!NOTE]
 > In the case of problems without a judge, little to no information will be displayed.
 # cjudge-submit
+Submits a problem to the corresponding judge.
+
+### Basic usage
+```
+cjudge-submit problem-folder
+```
+> [!IMPORTANT]
+> User and password of the judge will be necessary every time you try to submit a problem.
+
+> [!WARNING]
+> When using kattis you will need to introduce your token and username into the config file.
+
+### Extra parameters
+`-n`, `--notest`: By default the problem is tested before being submitted. If `--notest` this behaviour is overriden.
+
+
+
 # cjudge-test
