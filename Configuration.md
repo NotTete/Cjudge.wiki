@@ -1,0 +1,1 @@
+Once you run cjudge for the first time a configuration folder `.cjudge` will be created on your `$HOME`.
