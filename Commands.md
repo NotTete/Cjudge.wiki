@@ -1,1 +1,4 @@
-a
+# cjudge-create
+# cjudge-info
+# cjudge-submit
+# cjudge-test
