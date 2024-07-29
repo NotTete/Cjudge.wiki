@@ -15,6 +15,10 @@ winget install "Strawberry Perl"
 winget install MiKTeX
 ```
 
-# Kattis loggin
+# Kattis login
 
-Due to the numerous methods of logging in kattis, `cjudge` uses the acess the same token and username the [official kattis-cli](https://github.com/Kattis/kattis-cli) offers.
+Due to the numerous methods of logging in kattis, `cjudge` uses the acess the same token and username the [official kattis-cli](https://github.com/Kattis/kattis-cli) offers. 
+
+You can get your token and username logging in the following link: [https://open.kattis.com/download/kattisrc](https://open.kattis.com/download/kattisrc)
+
+Once you get you need to paste your token and user name in the corresponding config file parameter. The configuration file should be located on `$HOME/.cjudge/config.json` 
