@@ -76,6 +76,12 @@ Test a problem
 cjudge-test problem-folder
 ```
 
+### Custom test cases
+
+In order to write custom test cases you must save the input and output in the samples folder. The name of the files must be the same, for example: `testname.in` and `testname.out`
+
+You can also create tests with only input for example: `testname.in`. This tests will run but you won't get any veredict just your program output.
+
 ### Extra parameters
 `-i`, `--interactive`: Test your problem with an interactive sample
 
