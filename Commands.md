@@ -82,3 +82,10 @@ cjudge-test problem-folder
 `-nf`, `--nofile`: By default `cjudge-test` create files ending at `.res` with the output of your program in the samples folder. `--nofile` overrides this behaviour
 
 `-o`, `--output`: It changes the displayed information when running test. Avilable options: `quiet`, `error` and `full`. The default mode can be changed on config file
+
+- #### full output
+![cjudge-test-full.png](https://github.com/NotTete/Cjudge/blob/main/docs/cjudge-test-full.png)
+- #### error output
+![cjudge-test-error.png](https://github.com/NotTete/Cjudge/blob/main/docs/cjudge-test-error.png)
+- #### minimal output
+![cjudge-test-minimal.png](https://github.com/NotTete/Cjudge/blob/main/docs/cjudge-test-minimal.png)
