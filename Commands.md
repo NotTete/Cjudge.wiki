@@ -28,7 +28,8 @@ problem
 > ```
 
 > [!WARNING]
-> If you want to download Kattis problem statement you might find some problem if you don't have installed `latexmk` installed. Because kattis problem statements aren't directly downloaded, instead they are created using LaTeX with my package [kattispdf](https://github.com/NotTete/kattispdf).
+> If you want to download Kattis problem statement you might find some problem if you don't have installed `latexmk` installed. Because kattis problem statements aren't directly downloaded, instead they are created using LaTeX with my package [kattispdf](https://github.com/NotTete/kattispdf). [Learn more](https://github.com/NotTete/Cjudge/wiki/Kattis#kattis-problem-statement)
+
 ### Extra parameters
 `-p PATH`, `--path PATH`: By default the problem will be created as a folder in the current directory. If a `PATH` is provided it will be created inside the given path.
 
@@ -65,7 +66,7 @@ cjudge-submit problem-folder
 > User and password of the judge will be necessary every time you try to submit a problem.
 
 > [!WARNING]
-> When using kattis you will need to introduce your token and username into the config file.
+> When using kattis you will need to introduce your token and username into the config file. [Learn more](https://github.com/NotTete/Cjudge/wiki/Kattis#kattis-login)
 
 ### Extra parameters
 `-n`, `--notest`: By default the problem is tested before being submitted. If `--notest` this behaviour is overriden.
