@@ -13,7 +13,7 @@ problem
 ├── .meta
 └── samples
     ├── 1.in
-    └── 2.out
+    └── 1.out
 ```
 
 ### List of available judges:
