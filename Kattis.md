@@ -1,6 +1,6 @@
 # Kattis Problem Statement
 
-In order to get problem statements from kattis, cjudge uses [kattispdf](https://github.com/NotTete/Cjudge/kattispdf) which needs `latexmk` underhood.
+In order to get problem statements from kattis, cjudge uses [kattispdf](https://github.com/NotTete/kattispdf) which needs `latexmk` underhood.
 
 ### Linux
 `latexmk` is available in almost every package manager. Search it on your favourite package manager.
